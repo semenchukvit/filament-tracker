@@ -35,8 +35,8 @@ env:
   # Optional: comma-separated emails allowed to sign in. Uncomment to enable.
   - variable: ALLOWED_EMAILS
     value: semenchukvit@gmail.com
-  #   availability:
-  #     - RUNTIME
+    availability:
+      - RUNTIME
 
   # Optional: public URL used in sign-up emails, e.g. once you add a domain.
   # - variable: SITE_URL
