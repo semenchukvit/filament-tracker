@@ -21,10 +21,7 @@ const BASE_URLS: Record<BambuRegion, string> = {
 };
 
 const HEADERS = {
-  "User-Agent": "bambu_network_agent/01.09.05.01",
-  "X-BBL-Client-Name": "OrcaSlicer",
-  "X-BBL-Client-Type": "slicer",
-  "X-BBL-Client-Version": "01.09.05.51",
+  "User-Agent": "filament-tracker-selfhosted/1.0",
   "Content-Type": "application/json",
 };
 
